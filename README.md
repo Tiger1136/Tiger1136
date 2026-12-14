@@ -1,16 +1,14 @@
-## Hi there 👋
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/ren-dark.png" />
+    <img src="./assets/ren-sign.png" alt="Ren" width="145" />
+  </picture>
+</p>
 
-<!--
-**Tiger1136/Tiger1136** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <samp>
+    <a href="https://laoyoujuai.cn/">work</a> &nbsp;/&nbsp;
+    <a href="https://github.com/Tiger1136/laoyouju-ai">code</a> &nbsp;/&nbsp;
+    <a href="https://github.com/Tiger1136/laoyouju-ai/commits/main/">log</a>
+  </samp>
+</p>
